@@ -23,7 +23,7 @@ nav:
   - title: Blog
     url: /blog/
   - title: CV
-    url: /assets/aayushcvs.pdf
+    url: /assets/CV.pdf
 
 permalink: /:title/
 markdown: kramdown
