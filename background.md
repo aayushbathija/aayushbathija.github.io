@@ -9,20 +9,19 @@ title: Background
 
 ## Mathematics
 
-Working through Tao's Analysis I, and a number theory course covering ring-theory, with Mirroslav
+Analysis through Terence Tao, Group Theory through PiMath, Ring/Field theory at an AwesomeMath course.
 
-Yotov at AwesomeMath, which I'm using as an on-ramp to algebraic number theory. Studying pure math through handouts at ORMC.
+I'm currently reading the following:
+- Category Theory (up to representables) through Leinster
+- Topology through Armstrong
+- Elliptic Curves through Silverman and Tate (my favorite math book!)
 
-Mathematical logic is a subject I can't stop thinking about; I am learning about model theory.
+Mathematical Logic is my favorite subject; I'm currently learning some model theory and some Set Theory.
 
-Through Evan Chen's [Napkin](https://venhance.github.io/napkin/Napkin.pdf), I've tasted higher-math including Category Theory, Field Theory, and Topology.
-
-Also, AIME qualifier.
+After tasting some graduate level math through Napkin [Napkin](https://venhance.github.io/napkin/Napkin.pdf), I want to try to learn Algebraic Geometry and Algebraic Topology by the end of high school (admittedly, this is very far-fetched).
 
 ## Philosophy
 
 Currently reading through the canon.
 
-Making [videos](https://www.youtube.com/@BeggingTheQuestion-j5i) about them too. I'm mostly drawn to
-
-metaphysics and epistemology, and to Hegel, Kant, and Plato in particular.
+I'm mostly drawn to metaphysics and epistemology, and to Hegel, Kant, and Aquinas in particular.
